@@ -14,11 +14,11 @@ mkdir -p _site
 cp index.html _site/
 for para in $BAZY; do
   repo=${para%%:*}; slug=${para##*:}
-  echo "== $repo → /bazy-wiedzy/$slug/"
+  echo "== $repo → /$slug/"
   ( cd "zrodla/$repo"
     python3 tools/build_site.py
     # adres docelowy ustala ten skrypt, niezależnie od site_url zapisanego w repozytorium bazy
-    sed -i "s#^site_url: .*#site_url: https://kanthakdominik.github.io/bazy-wiedzy/$slug/#" _site/mkdocs.yml
+    sed -i "s#^site_url: .*#site_url: https://bazy-wiedzy.github.io/$slug/#" _site/mkdocs.yml
     mkdocs build --strict -f _site/mkdocs.yml )
   cp -r "zrodla/$repo/_site/public" "_site/$slug"
 done

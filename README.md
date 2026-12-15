@@ -1,13 +1,13 @@
-# bazy-wiedzy
+# bazy-wiedzy.github.io
 
-Moje bazy wiedzy w jednym miejscu: **https://kanthakdominik.github.io/bazy-wiedzy/**
+Bazy wiedzy w jednym miejscu: **https://bazy-wiedzy.github.io/**
 
 | Baza | Strona | Repozytorium (źródło treści) |
 | --- | --- | --- |
-| Elektronika i Telekomunikacja | [/bazy-wiedzy/eit/](https://kanthakdominik.github.io/bazy-wiedzy/eit/) | [EiT](https://github.com/kanthakdominik/EiT) |
-| Fizyka | [/bazy-wiedzy/fizyka/](https://kanthakdominik.github.io/bazy-wiedzy/fizyka/) | [Fizyka](https://github.com/kanthakdominik/Fizyka) |
-| Elektryka | [/bazy-wiedzy/elektryka/](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/) | [Elektryka](https://github.com/kanthakdominik/Elektryka) |
-| FPGA | [/bazy-wiedzy/fpga/](https://kanthakdominik.github.io/bazy-wiedzy/fpga/) | [FPGA](https://github.com/kanthakdominik/FPGA) |
+| Elektronika i Telekomunikacja | [/eit/](https://bazy-wiedzy.github.io/eit/) | [EiT](https://github.com/bazy-wiedzy/EiT) |
+| Fizyka | [/fizyka/](https://bazy-wiedzy.github.io/fizyka/) | [Fizyka](https://github.com/bazy-wiedzy/Fizyka) |
+| Elektryka | [/elektryka/](https://bazy-wiedzy.github.io/elektryka/) | [Elektryka](https://github.com/bazy-wiedzy/Elektryka) |
+| FPGA | [/fpga/](https://bazy-wiedzy.github.io/fpga/) | [FPGA](https://github.com/bazy-wiedzy/FPGA) |
 
 ## Jak to działa
 
@@ -18,13 +18,13 @@ Moje bazy wiedzy w jednym miejscu: **https://kanthakdominik.github.io/bazy-wiedz
 - Przebudowa startuje po pushu tutaj, po pushu w repozytorium bazy (`repository_dispatch`
   `baza-zmieniona`, wymaga sekretu `BAZY_WIEDZY_TOKEN` w repozytorium bazy), co noc i ręcznie
   (Actions → Deploy to GitHub Pages → Run workflow).
-- Stare adresy (`/EiT/`, `/Fizyka/`, `/Elektryka/`, `/FPGA/`) publikują już tylko
-  przekierowania na nowe (`tools/przekierowania.py` w repozytorium bazy).
+- Repozytoria baz nie publikują własnych stron GitHub Pages (Pages wyłączone), żeby ich adresy
+  nie kolidowały z `/eit/`, `/fizyka/`, `/elektryka/`, `/fpga/`.
 
 Lokalnie:
 
 ```bash
 pip install "mkdocs==1.6.1" "mkdocs-material==9.7.7"
-mkdir -p zrodla && for r in EiT Fizyka Elektryka FPGA; do git clone --depth 1 https://github.com/kanthakdominik/$r zrodla/$r; done
+mkdir -p zrodla && for r in EiT Fizyka Elektryka FPGA; do git clone --depth 1 https://github.com/bazy-wiedzy/$r zrodla/$r; done
 ./zbuduj.sh && python3 -m http.server -d _site
 ```
