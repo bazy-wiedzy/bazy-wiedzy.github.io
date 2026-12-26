@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bazy wiedzy</title>
-<meta name="description" content="Darmowe, otwarte bazy wiedzy po polsku: elektronika i telekomunikacja, fizyka, elektryka i uprawnienia SEP, FPGA.">
+<meta name="description" content="Darmowe, otwarte bazy wiedzy po polsku: elektronika i telekomunikacja, fizyka, elektryka i uprawnienia SEP, FPGA, budowa domu.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111827'/%3E%3Cpath d='M8 22V10h4l4 8 4-8h4v12' fill='none' stroke='%23fbbf24' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -18,6 +18,7 @@
     --fiz: #7c3aed;
     --ele: #d97706;
     --fpga: #059669;
+    --dom: #c2410c;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -31,6 +32,7 @@
       --fiz: #a78bfa;
       --ele: #fbbf24;
       --fpga: #34d399;
+      --dom: #fb923c;
     }
   }
   * { box-sizing: border-box; }
@@ -73,6 +75,7 @@
   .card.fiz { --accent: var(--fiz); }
   .card.ele { --accent: var(--ele); }
   .card.fpga { --accent: var(--fpga); }
+  .card.dom { --accent: var(--dom); }
 
   .icon {
     width: 44px; height: 44px; border-radius: 12px; margin-bottom: 18px;
@@ -128,7 +131,8 @@
     <p class="eyebrow">Otwarte bazy wiedzy</p>
     <h1>Bazy wiedzy</h1>
     <p class="lead">Darmowe materiały do samodzielnej nauki, pisane po polsku: od fizyki i elektryki
-      po pełny program elektroniki i telekomunikacji oraz projektowanie układów FPGA.
+      po pełny program elektroniki i telekomunikacji oraz projektowanie układów FPGA,
+      a także budowę domu.
       Każda baza to uporządkowane moduły z wyjaśnieniami, przykładami, zadaniami i źródłami.</p>
   </header>
 
@@ -211,6 +215,26 @@
         <a class="btn" href="fpga/">Otwórz
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="gh" href="https://github.com/bazy-wiedzy/FPGA">
+          <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+          GitHub</a>
+      </div>
+    </article>
+
+    <article class="card dom">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      </div>
+      <h2>Budowa domu</h2>
+      <p class="tagline">Od wyboru działki do przeprowadzki</p>
+      <p class="desc">Budowa domu dla osoby, która zaczyna od zera: 30 etapów z rysunkami, wybory rozpisane
+        na opcje A, B i C, rozmowa z architektem, dobór ekip i kontrola robót na budowie.</p>
+      <ul class="tags">
+        <li>30 etapów</li><li>192 wybory</li><li>materiały</li><li>ekipy</li><li>odbiory</li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="budowa-domu/">Otwórz
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="gh" href="https://github.com/bazy-wiedzy/BudowaDomu">
           <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
           GitHub</a>
       </div>

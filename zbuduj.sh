@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-BAZY="EiT:eit Fizyka:fizyka Elektryka:elektryka FPGA:fpga"
+BAZY="EiT:eit Fizyka:fizyka Elektryka:elektryka FPGA:fpga BudowaDomu:budowa-domu"
 
 rm -rf _site
 mkdir -p _site

@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 
-# Buduje spis baz oraz wszystkie cztery bazy wiedzy (EiT, Fizyka, Elektryka, FPGA) z ich repozytoriów
+# Buduje spis baz oraz wszystkie bazy wiedzy (EiT, Fizyka, Elektryka, FPGA, BudowaDomu) z ich repozytoriów
 # i publikuje je razem pod https://bazy-wiedzy.github.io/<slug>/.
 # Uruchamia się po pushu tutaj, po pushu w repozytorium bazy (repository_dispatch „baza-zmieniona”,
 # wysyłany przez pages.yml tamtego repozytorium), co noc jako zabezpieczenie i ręcznie.
@@ -35,6 +35,8 @@ jobs:
         with: { repository: bazy-wiedzy/Elektryka, path: zrodla/Elektryka }
       - uses: actions/checkout@v5
         with: { repository: bazy-wiedzy/FPGA, path: zrodla/FPGA }
+      - uses: actions/checkout@v5
+        with: { repository: bazy-wiedzy/BudowaDomu, path: zrodla/BudowaDomu }
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
